@@ -1,0 +1,8 @@
+
+SET(APP_VERSION_FILEPATH ${CMAKE_CURRENT_SOURCE_DIR}/version/version.txt)
+
+IF(${TARGET_PLATFORM} STREQUAL "CYT2B75_M0PLUS")
+    INCLUDE(${CMAKE_CURRENT_SOURCE_DIR}/app/config/app_m0plus_config.cmake)
+ELSE()
+    INCLUDE(${CMAKE_CURRENT_SOURCE_DIR}/app/config/app_m4_config.cmake)
+ENDIF()

@@ -1,0 +1,3 @@
+[submodule "Firmware/asdk"]
+	path = Firmware/asdk
+	url = git@github.com:AtherEnergy/asdk.git

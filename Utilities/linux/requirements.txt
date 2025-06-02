@@ -1,0 +1,6 @@
+websockets==10.3
+pyserial==3.5
+python-can==3.3.4
+asyncio==3.4.3
+cantools==39.4.2
+multiprocess==0.70.16
